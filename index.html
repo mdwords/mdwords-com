@@ -661,7 +661,7 @@
   @media(max-width:600px){
     .fb h3{font-size:clamp(15.5px,4.5vw,17px)!important;white-space:nowrap}
     .fb .fmore p{font-size:clamp(12.5px,3.8vw,14.5px)!important;max-width:none!important;white-space:nowrap}
-    #what .intro h2,#how .intro h2{font-size:clamp(25px,7.2vw,31px)!important;text-wrap:balance}
+    #what .intro h2,#how .intro h2{font-size:min(28px,7.2vw)!important;text-wrap:balance}
     #how .step h3{max-width:14em;text-wrap:balance}
   }
   @media(max-width:340px){#how .step h3{font-size:14.5px!important;max-width:15em}
@@ -724,6 +724,36 @@
   @media(max-width:360px){.hero-proof li{grid-template-columns:66px max-content!important}}
   .who-n{text-wrap:balance}
   .faq summary{text-wrap:balance}
+
+  /* section 2 heading: two full-width lines on phones */
+  @media(max-width:600px){#problem .intro h2{font-size:min(28px,calc((100vw - 62px) / 12.2))!important;white-space:nowrap;text-wrap:initial!important}#problem .intro h2 em{white-space:nowrap}}
+
+  /* one heading size for every section (the audit size): 38px desktop, 28px phones */
+  section h2,#problem .intro h2,.about-text>h2{font-size:38px!important;line-height:1.14!important}
+  @media(max-width:600px){section h2,.about-text>h2{font-size:28px!important}#problem .intro h2{font-size:min(28px,calc((100vw - 62px) / 12.2))!important}#problem .intro h2 em{font-size:1em!important}}
+
+  /* ===== symmetry system: one spacing, one type scale ===== */
+  main section,body>section,section.dark,section.alt,#who,#what,#about,#audit,#problem,#faq,#proof,#gap,#how,.inbox{padding-top:104px!important;padding-bottom:104px!important}
+  @media(max-width:600px){main section,body>section,section.dark,section.alt,#who,#what,#about,#audit,#problem,#faq,#proof,#gap,#how,.inbox{padding-top:64px!important;padding-bottom:64px!important}}
+  @media(min-width:601px){#who{margin-top:14px!important}}
+  /* text sizes: lead 17, body 16, small 15, label 14 */
+  .fleak,.action,.sample,.quotes-more,.fb .fmore p{font-size:15px!important}
+  @media(max-width:600px){.fb .fmore p{font-size:clamp(12.5px,3.8vw,15px)!important}.fleak,.action,.sample,.quotes-more{font-size:15px!important}}
+  @media(min-width:601px){.who-grid li{font-size:15px!important}}
+  .t-more,.foot .copy,.foot .copy span,.foot .copy a,.who-n,.form-alt{font-size:14px!important}
+  /* small caps labels: one style */
+  .eyebrow{font-size:12px!important;letter-spacing:.14em!important}
+
+  /* no sideways wobble on phones */
+  html,body{overflow-x:clip;overscroll-behavior-x:none}
+  @media(max-width:600px){body{touch-action:pan-y pinch-zoom}.types,.quotes,#quotes{touch-action:pan-x pan-y pinch-zoom;overscroll-behavior-x:contain}}
+
+  /* desktop: every block on the same 876px content width */
+  @media(min-width:601px){
+    #problem .intro,#problem .intro p,.intro,.intro p,.pull-q,.close .wrap>*,.close p{max-width:none!important}
+    .inbox .wrap,.close .wrap{max-width:920px!important;padding-left:22px!important;padding-right:22px!important}
+    .pull-q{width:100%;text-wrap:balance!important}.pull-q em{display:block;margin-top:.15em}
+  }
 </style>
 </head>
 <body>
@@ -747,7 +777,7 @@
     <div class="hero-top">
     <div class="hero-text">
     <h1><span class="l1">You do meaningful work.</span> <em>I put it into words.</em></h1>
-    <p class="lede">Emails, newsletters, and social media posts for people who regenerate hearts, bodies, or the Earth.</p>
+    <p class="lede">Emails, newsletters, and social media posts for people who regenerate hearts, bodies, or the&nbsp;Earth.</p>
     <div class="cta-row">
       <a class="btn gold" href="#audit">Get a free written audit</a>
       <a class="btn ghost" href="https://calendar.proton.me/bookings#bBhWWZU58l5EDETsgP4UAC5LmsnZauwb7FYi9TYeCno=" target="_blank" rel="noopener">Book a call</a>
@@ -756,9 +786,9 @@
     <figure class="hero-photo"><img src="images/hero.jpg" alt="Malou smiling on a city street" onerror="this.parentNode.remove()"></figure>
     </div>
     <ul class="hero-proof">
-      <li><b>15+ years</b>in marketing &amp; communication</li>
-      <li><b>250,000+</b>subscribers on a list I ran</li>
-      <li><b>60%</b>open rate on a coach&#39;s newsletter</li>
+      <li><b>15+ years</b>in marketing &amp;&nbsp;communication</li>
+      <li><b>250,000+</b>subscribers on a list I&nbsp;ran</li>
+      <li><b>60%</b>open rate on a coach&#39;s&nbsp;newsletter</li>
     </ul>
   </div>
 </header>
@@ -766,8 +796,8 @@
 <section id="problem">
   <div class="wrap">
     <div class="intro">
-            <h2>You ask people for their time, money, or resources. <em>Why would they?</em></h2>
-      <p>People say <strong><em>yes</em></strong> once they feel they know you, trust you, and see the value you give them. <span class="mywork">I write emails, newsletters, and social media posts that touch hearts, because that is where a full <strong><em>yes</em></strong> lives.</span></p>
+            <h2>You ask people for their<br class="mbr"> time, money, or resources. <em>Why would they say yes?</em></h2>
+      <p>People say <strong><em>yes</em></strong> once they feel they know you, trust you, and see the value you provide. <span class="mywork">I write emails, newsletters, and social media posts that touch hearts, because that is where a full <strong><em>yes</em></strong>&nbsp;lives.</span></p>
     </div>
   </div>
 </section>
@@ -781,40 +811,40 @@
       <li class="fb" style="width:100%;--s:2.5%;--c:63,94,69">
         <span class="fcap">1 · Discovery</span>
         <h3>People hear about you</h3>
-        <div class="fmore"><div><p>A post, an ad, a friend,<br class="mbr"> an article, a search.</p></div></div>
+        <div class="fmore"><div><p>A post, an ad, a friend,<br class="mbr"> an article, a&nbsp;search.</p></div></div>
       </li>
       <li class="fb" style="width:95%;--s:2.63%;--c:54,107,99">
         <span class="fcap">2 · Interest</span>
         <h3>They look you up</h3>
-        <div class="fmore"><div><p>Your website, social<br class="mbr"> profiles, and reviews.</p></div></div>
+        <div class="fmore"><div><p>Your website, social<br class="mbr"> profiles, and&nbsp;reviews.</p></div></div>
       </li>
       <li class="fleak" aria-label="Leak"><svg class="leak-arrow l" viewBox="0 0 40 28" aria-hidden="true"><path d="M36 4 C24 4 14 8 6 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M5 12 L6 21 L14 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Most people leave here.</b> They aren&#39;t ready yet, and without their email, you can&#39;t reach them again.</span><svg class="leak-arrow r" viewBox="0 0 40 28" aria-hidden="true"><path d="M36 4 C24 4 14 8 6 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M5 12 L6 21 L14 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></li>
       <li class="fb" style="width:90%;--s:2.78%;--c:44,98,121">
         <span class="fcap">3 · Sign-up</span>
         <h3>They give you their email</h3>
-        <div class="fmore"><div><p>For a free guide or email course<br class="mbr"> that helps with their problem.</p></div></div>
+        <div class="fmore"><div><p>For a free guide or email course<br class="mbr"> that helps with their&nbsp;problem.</p></div></div>
       </li>
       <li class="fb" style="width:85%;--s:2.94%;--c:45,82,135">
         <span class="fcap">4 · Trust</span>
         <h3>They hear from you every week</h3>
-        <div class="fmore"><div><p>A newsletter with your story and<br class="mbr"> advice they can use right away.</p></div></div>
+        <div class="fmore"><div><p>A newsletter with your story and<br class="mbr"> advice they can use right&nbsp;away.</p></div></div>
       </li>
       <li class="fb" style="width:80%;--s:3.12%;--c:33,63,111">
         <span class="fcap">5 · Yes</span>
         <h3>They buy, apply, join, or give</h3>
-        <div class="fmore"><div><p>A short email sequence makes<br class="mbr"> the offer when they&#39;re ready.</p></div></div>
+        <div class="fmore"><div><p>A short email sequence makes<br class="mbr"> the offer when they&#39;re&nbsp;ready.</p></div></div>
       </li>
       <li class="fb" style="width:75%;--s:3.33%;--c:154,104,62">
         <span class="fcap">6 · Repeat</span>
         <h3>They come back</h3>
-        <div class="fmore"><div><p>They buy or give again<br class="mbr"> and tell others.</p></div></div>
+        <div class="fmore"><div><p>They buy or give again<br class="mbr"> and tell&nbsp;others.</p></div></div>
       </li>
     </ol>
   </div>
 </section>
 
 <section class="dark inbox">
-  <div class="wrap"><p class="pull-q">You know the emails you&#39;re excited to see in your inbox and can&#39;t wait to open? <em>That&#39;s what I write.</em></p></div>
+  <div class="wrap"><p class="pull-q">You know the emails you&#39;re excited to see in your inbox and can&#39;t wait to open? <em>That&#39;s what I&nbsp;write.</em></p></div>
 </section>
 
 <section id="what">
@@ -867,9 +897,9 @@
   <div class="wrap">
     <div class="intro">
       <h2>Who I work with</h2>
-      <p>People, businesses, and organizations<br class="mbr"> who work with integrity.</p>
+      <p>People, businesses, and organizations<br class="mbr"> who work with&nbsp;integrity.</p>
     </div>
-    <ul class="who-grid"><li>Health &amp; longevity</li><li>Somatics</li><li>Psychedelic therapy</li><li>Spirituality</li><li>Personal growth</li><li>Leadership</li><li>Nature regeneration</li><li>Deathcare</li></ul>
+    <ul class="who-grid"><li>Health &amp;&nbsp;longevity</li><li>Somatics</li><li>Psychedelic therapy</li><li>Spirituality</li><li>Personal growth</li><li>Leadership</li><li>Nature regeneration</li><li>Deathcare</li></ul>
   </div>
 </section>
 
@@ -877,7 +907,7 @@
   <div class="wrap">
     <div class="intro">
             <h2>How we work together: you talk, I write</h2>
-      <p>You and your team work directly with me, from the first call to the last email. Nothing goes out before you approve it.</p>
+      <p>You and your team work directly with me, from the first call to the last email. Nothing goes out before you approve&nbsp;it.</p>
     </div>
     <div class="steps">
       <div class="step"><span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M16 16l4 4"/></svg></span><span class="sn">1</span><div><h3>I research your industry and audience</h3></div></div>
@@ -900,12 +930,12 @@
       </figure>
       <div class="about-text">
                 <h2>Hi, I'm Malou Michelle.</h2>
-        <p>I've always considered myself a storyteller. My 15 years in marketing took me from writing short stories for a blog to ghostwriting for executives, which I&#39;ve done for the last 6.</p>
-        <p>For the last 10 years I've lived as a digital nomad, exploring cultures from the inside: indigenous wisdom, death and grief, and somatic practices. Human relationships underpin it all.</p>
-        <p>I now combine that experience with what I know about marketing, so that those who help regenerate our hearts, bodies, and the Earth get to do their work. Let's get you the right people and resources to complete your mission.</p>
+        <p>I've always considered myself a storyteller. My 15 years in marketing took me from writing short stories for a blog to ghostwriting for executives, which I&#39;ve done for the last&nbsp;6.</p>
+        <p>During 10 of those years, I worked remotely and lived as a &ldquo;digital nomad.&rdquo; This allowed me to explore cultures from the inside, get closer to nature, learn from indigenous wisdom and somatic practices, and confront death&nbsp;&amp;&nbsp;grief. With human relationships underpinning it&nbsp;all.</p>
+        <p>I now combine that experience with what I know about marketing, so that those who help regenerate our hearts, bodies, and the Earth get to do their work. Let's get you the right people and resources to complete your&nbsp;mission.</p>
       </div>
       <div class="about-links">
-        <p class="sample">See how I write: <a class="textlink" href="https://deathtechroadmap.com" target="_blank" rel="noopener">my 5-day email course</a> (written for deathtech founders)</p>
+        <p class="sample">See how I write: <a class="textlink" href="https://deathtechroadmap.com" target="_blank" rel="noopener">my 5-day email course</a> (written for deathtech&nbsp;founders)</p>
       </div>
     </div>
   </div>
@@ -919,7 +949,7 @@
     <div class="carousel">
       <div class="quotes" id="quotes" tabindex="0" aria-label="Client testimonials, scroll sideways for more">
       <figure class="quote">
-        <p>&ldquo;Deeply aware of the changes happening inside and around us, Malou not only has <strong>a sometimes baffling ability to give words to truth</strong>; she also knows how to channel those words. Very happy to have worked with her; highly recommended for anyone looking to give voice to meaning — no bullshit.&rdquo;</p>
+        <p>&ldquo;Deeply aware of the changes happening inside and around us, Malou not only has <strong>a sometimes baffling ability to give words to truth</strong>; she also knows how to channel those words. Very happy to have worked with her; highly recommended for anyone looking to give voice to meaning — no&nbsp;bullshit.&rdquo;</p>
         <cite class="has-av"><span class="av" aria-hidden="true">RR</span><span class="who-n"><b><a href="https://www.linkedin.com/in/raymundoresink/" target="_blank" rel="noopener">Raymundo Resink</a></b>Co-Founder, Miracle Project</span></cite>
       </figure>
       <figure class="quote">
@@ -927,20 +957,20 @@
         <cite class="has-av"><span class="av" aria-hidden="true">JW</span><span class="who-n"><b><a href="https://www.linkedin.com/in/jakobien/" target="_blank" rel="noopener">Jakobien van der Weijden</a></b>Psychedelic-assisted coach</span></cite>
       </figure>
       <figure class="quote">
-        <p>&ldquo;Malou wrote the launch material for Soundstage, including our website copy, press releases and emails. Our product was technical, from low-latency streaming to a 3D virtual venue, and <strong>she made it clear to artists, fans and event organisers</strong>. She asks good questions, tells you honestly when something isn't working, and understands what the people you're writing for care about. She's a great communicator and a pleasure to work with.&rdquo;</p>
+        <p>&ldquo;Malou wrote the launch material for Soundstage, including our website copy, press releases and emails. Our product was technical, from low-latency streaming to a 3D virtual venue, and <strong>she made it clear to artists, fans and event organisers</strong>. She asks good questions, tells you honestly when something isn't working, and understands what the people you're writing for care about. She's a great communicator and a pleasure to work&nbsp;with.&rdquo;</p>
         <cite class="has-av"><span class="av" aria-hidden="true">AK</span><span class="who-n"><b><a href="https://www.linkedin.com/in/ara-kevonian/" target="_blank" rel="noopener">Ara Kevonian</a></b>Founder &amp; CEO, Soundstage</span></cite>
       </figure>
       <figure class="quote">
-        <p>&ldquo;Malou worked with us on a real estate regeneration project during preparations for our syndicate raise. She rewrote and tightened our raise materials <strong>so investors could understand the project and act on it quickly</strong>. She also created our event materials, co-hosted our investor community events, and gave us operational support throughout. She's organised, quick to learn a complex project, and easy to work with.&rdquo;</p>
+        <p>&ldquo;Malou worked with us on a real estate regeneration project during preparations for our syndicate raise. She rewrote and tightened our raise materials <strong>so investors could understand the project and act on it quickly</strong>. She also created our event materials, co-hosted our investor community events, and gave us operational support throughout. She's organised, quick to learn a complex project, and easy to work&nbsp;with.&rdquo;</p>
         <cite class="has-av"><span class="av" aria-hidden="true">NK</span><span class="who-n"><b><a href="https://www.linkedin.com/in/nickkatz/" target="_blank" rel="noopener">Nick Katz</a></b>Founder, RAISE</span></cite>
       </figure>
       <figure class="quote">
-        <p>&ldquo;She is organized, thoughtful, and <strong>ready to help you increase your online presence</strong>! Get to know her expertise through her 5 day email course!&rdquo;</p>
+        <p>&ldquo;She is organized, thoughtful, and <strong>ready to help you increase your online presence</strong>! Get to know her expertise through her 5 day email&nbsp;course!&rdquo;</p>
         <cite class="has-av"><span class="av" aria-hidden="true">LN</span><span class="who-n"><b><a href="https://www.linkedin.com/in/laurel-nicholson-53975a218/" target="_blank" rel="noopener">Laurel Nicholson</a></b>The Death &amp; Resurrection Doula</span></cite>
       </figure>
       </div>
       <div class="car-foot">
-      <p class="quotes-more"><a href="https://www.linkedin.com/in/malou-michelle/" target="_blank" rel="noopener">Read the full recommendations on my LinkedIn profile</a></p>
+      <p class="quotes-more"><a href="https://www.linkedin.com/in/malou-michelle/" target="_blank" rel="noopener">Read the full recommendations on my LinkedIn&nbsp;profile</a></p>
       <div class="car-nav">
         <button type="button" class="car-btn" id="car-prev" aria-label="Previous testimonials">&larr;</button>
         <button type="button" class="car-btn" id="car-next" aria-label="Next testimonials">&rarr;</button>
@@ -958,10 +988,10 @@
       <h2>Get a free written audit of your content</h2>
       <p>Send me your website. Within 5 business days I'll email you a written audit of 2&nbsp;to&nbsp;4&nbsp;pages.</p>
       <ul>
-        <li>What already works, and why</li>
-        <li>Which channels you use, and what's missing</li>
-        <li>Whether visitors can sign up, and what happens next</li>
-        <li>The first things I'd change</li>
+        <li>What already works, and&nbsp;why</li>
+        <li>Which channels you use, and what's&nbsp;missing</li>
+        <li>Whether visitors can sign up, and what happens&nbsp;next</li>
+        <li>The first things I'd&nbsp;change</li>
       </ul>
       <figure class="audit-ex"><img src="images/audit-example-2.jpg" alt="Example of the first page of a written content audit for a fictional somatic therapy practice" loading="lazy" width="1050" height="900"><figcaption>Example of a first page</figcaption></figure>
       </div>
@@ -969,7 +999,7 @@
       <div class="audit-form">
         <iframe data-tally-src="https://tally.so/embed/gbq7YO?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="820" frameborder="0" marginheight="0" marginwidth="0" title="Free written content audit"></iframe>
       </div>
-      <p class="form-alt">Form not showing? <a href="https://tally.so/r/gbq7YO" target="_blank" rel="noopener">Open it in a new tab.</a></p>
+      <p class="form-alt">Form not showing? <a href="https://tally.so/r/gbq7YO" target="_blank" rel="noopener">Open it in a new&nbsp;tab.</a></p>
       </div>
     </div>
   </div>
@@ -983,36 +1013,36 @@
     <div class="faq">
       <details>
         <summary>What does it cost?</summary>
-        <p><strong>Every offer is custom-made</strong> to fit your specific goal. The first step is to understand what that is and what is preventing you from getting there. After that, you can get a clear scope and quote. The 30-minute call is free, and so is the audit.</p>
+        <p><strong>Every offer is custom-made</strong> to fit your specific goal. The first step is to understand what that is and what is preventing you from getting there. After that, you can get a clear scope and quote. The 30-minute call is free, and so is the&nbsp;audit.</p>
       </details>
       <details>
         <summary>I don't sell anything. Is this for me?</summary>
-        <p>Yes. People who donate, join, volunteer, or invest also need <strong>time to build trust</strong> between hearing about you and saying yes.</p>
+        <p>Yes. People who donate, join, volunteer, or invest also need <strong>time to build trust</strong> between hearing about you and saying&nbsp;yes.</p>
       </details>
       <details>
         <summary>How long do we work together?</summary>
-        <p>The minimum is <strong>3 months</strong>. To see results, I recommend <strong>at least 6 months</strong>.</p>
+        <p>The minimum is <strong>3 months</strong>. To see results, I recommend <strong>at least 6&nbsp;months</strong>.</p>
       </details>
       <details>
         <summary>Can you guarantee results?</summary>
-        <p>No one can promise sales, because your offer and timing play a part too. <strong>What I promise:</strong> well-written emails and posts in your voice, out on schedule, and a monthly report on the numbers.</p>
+        <p>No one can promise sales, because your offer and timing play a part too. <strong>What I promise:</strong> well-written emails and posts in your voice, out on schedule, and a monthly report on the&nbsp;numbers.</p>
       </details>
       <details>
         <summary>Can AI do this?</summary>
-        <p>No. AI speeds up research and planning. <strong>The writing needs a person</strong>: someone who asks the right questions, listens to you, and can read between the lines.</p>
-        <p>So <strong>I write your emails and posts myself</strong>. I use AI for research, planning, and checking my own drafts. <a class="textlink" href="https://deathtechroadmap.com" target="_blank" rel="noopener">Read my 5-day email course to see how I write.</a></p>
+        <p>No. AI speeds up research and planning. <strong>The writing needs a person</strong>: someone who asks the right questions, listens to you, and can read between the&nbsp;lines.</p>
+        <p>So <strong>I write your emails and posts myself</strong>. I use AI for research, planning, and checking my own drafts. <a class="textlink" href="https://deathtechroadmap.com" target="_blank" rel="noopener">Read my 5-day email course to see how I&nbsp;write.</a></p>
       </details>
       <details>
         <summary>Will it sound like me?</summary>
-        <p>Yes. That is what the <strong>weekly calls</strong> are for. I write from your own words and the way you say things, and <strong>you sign off on every piece</strong> before it goes out.</p>
+        <p>Yes. That is what the <strong>weekly calls</strong> are for. I write from your own words and the way you say things, and <strong>you sign off on every piece</strong> before it goes&nbsp;out.</p>
       </details>
       <details>
         <summary>How much of my time does it take?</summary>
-        <p><strong>One 30 to 60-minute call a week</strong>, plus the time to read what I've written before it goes out.</p>
+        <p><strong>One 30 to 60-minute call a week</strong>, plus the time to read what I've written before it goes&nbsp;out.</p>
       </details>
       <details>
         <summary>I don't have an email list yet. Can we still work together?</summary>
-        <p>Yes. We start with <strong>the email course or guide</strong> that gives people a reason to join your list.</p>
+        <p>Yes. We start with <strong>the email course or guide</strong> that gives people a reason to join your&nbsp;list.</p>
       </details>
     </div>
   </div>
@@ -1021,7 +1051,7 @@
 <section class="dark close nat" style="--img:url(images/close-home.jpg)">
   <div class="wrap">
     <h2>Ready for the right people <em>to say yes?</em></h2>
-    <p>Let me look at your content first, or book a 30-minute call.</p>
+    <p>Let me look at your content first, or book a 30-minute&nbsp;call.</p>
     <div class="cta-row">
       <a class="btn gold" href="#audit">Get a free written audit</a>
       <a class="btn ghost" href="https://calendar.proton.me/bookings#bBhWWZU58l5EDETsgP4UAC5LmsnZauwb7FYi9TYeCno=" target="_blank" rel="noopener">Book a call</a>
@@ -1032,7 +1062,7 @@
 <aside class="nudge" id="nudge" aria-label="Free written audit" hidden>
   <button type="button" class="nudge-x" id="nudge-x" aria-label="Close">&times;</button>
   <span class="eyebrow">Free, and I write it myself</span>
-  <p>Send me your website. Within 5 business days I email you 2 to 4 pages: what already works, what's missing, and the first things I'd change.</p>
+  <p>Send me your website. Within 5 business days I email you 2 to 4 pages: what already works, what's missing, and the first things I'd&nbsp;change.</p>
   <span class="nudge-m">Free: 2 to 4 pages on your content</span>
   <a class="btn gold" href="#audit" id="nudge-go">Request my audit</a>
   <small class="nudge-fine">The form asks for your name, email and website.</small>
@@ -1062,7 +1092,7 @@
     var items=[];
     groups.forEach(function(g){
       var no=g.qs.filter(function(q){return ans[q]==='n';});
-      if(no.length){items.push("<li><span class='vname'>"+g.name+".</span> "+no.map(function(q){return why[q];}).join(" ")+"</li>");}
+      if(no.length){items.push("<li><span class='vname'>"+g.name+".</span> "+no.map(function(q){return why[q];}).join("&nbsp;")+"</li>");}
     });
     var h;
     if(!items.length){h="<b>The basics are in place</b>You post, people can join your list, and your list hears from you. A written audit will show what to sharpen. <a href='#audit'>Get the free audit.</a>";}
