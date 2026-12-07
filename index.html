@@ -801,6 +801,21 @@
   .who-in .who-grid li{background:#fff!important}
   @media(max-width:350px){.who-in{padding-left:8px!important;padding-right:8px!important}.who-in .who-grid li{font-size:10.8px!important;padding:11px 2px!important}}
   @media(max-width:600px){.who-in{padding:26px 12px 12px;margin-top:44px!important}.who-in .who-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;max-width:none!important}.who-in .who-grid li{font-size:clamp(12px,3.5vw,14px)!important;padding:12px 4px!important}.who-lead .mbr{display:none!important}.who-lead{text-wrap:balance!important;font-size:15.5px!important}}
+
+  /* who box: fern band (v128) */
+  .who-in{background:linear-gradient(180deg,rgba(227,233,241,0) 0px,rgba(227,233,241,0) 40px,rgba(227,233,241,.9) 100px,#E3E9F1 128px),linear-gradient(135deg,rgba(56,81,62,.7) 0%,rgba(44,72,88,.62) 55%,rgba(33,63,111,.7) 100%) top/100% 132px no-repeat,url(images/how.jpg) center 40%/100% auto no-repeat,#E3E9F1!important;padding-top:118px!important;overflow:hidden}
+  .who-in .who-grid li{box-shadow:0 1px 2px rgba(33,63,111,.08)}
+  @media(max-width:600px){.who-in{background:linear-gradient(180deg,rgba(227,233,241,0) 0px,rgba(227,233,241,0) 30px,rgba(227,233,241,.9) 76px,#E3E9F1 98px),linear-gradient(135deg,rgba(56,81,62,.7) 0%,rgba(44,72,88,.62) 55%,rgba(33,63,111,.7) 100%) top/100% 102px no-repeat,url(images/how.jpg) center top/220% auto no-repeat,#E3E9F1!important;padding-top:92px!important}}
+
+  .who-h{font-family:var(--sans)!important;font-weight:500!important;font-size:24px!important;line-height:1.2;color:var(--navy,#213F6F);text-align:center;margin:0 0 8px!important;letter-spacing:-.01em}
+  .who-in .who-lead{margin-top:0!important}
+  @media(max-width:600px){.who-h{font-size:21px!important}}
+  .jump .fmore{transition:none!important}
+  .nav-links a{white-space:nowrap}
+  @media(min-width:721px) and (max-width:900px){.nav-links{gap:18px}.nav-links a[href="#about"]{display:none}}
+  @media(min-width:721px){.nav-links a{font-size:15px!important;color:var(--ink)!important;font-weight:500}.nav-links a:hover{color:var(--navy,#213F6F)!important}}
+  @media(min-width:721px) and (max-width:900px){.nav-links a{font-size:14px!important}.nav-links{gap:16px}}
+  @media(max-width:720px){.nav-links a.d-only{display:none!important}}
 </style>
 </head>
 <body>
@@ -809,11 +824,12 @@
   <div class="wrap">
     <a class="logo" href="#top">md<span>words</span></a>
     <nav class="nav-links">
-      <a href="#what">What I offer</a>
-      <a href="#how">How I work</a>
+      <a href="#what">Ways I help</a>
+      <a href="#how">How it works</a>
+      <a href="#about">About me</a>
       <a href="#proof">Testimonials</a>
-      <a class="m-only" href="#faq">Questions</a>
-      <a href="https://calendar.proton.me/bookings#bBhWWZU58l5EDETsgP4UAC5LmsnZauwb7FYi9TYeCno=" target="_blank" rel="noopener">Book a call</a>
+      <a class="m-only" href="#faq">FAQ</a>
+      <a class="d-only" href="https://calendar.proton.me/bookings#bBhWWZU58l5EDETsgP4UAC5LmsnZauwb7FYi9TYeCno=" target="_blank" rel="noopener">Book a call</a>
     </nav>
     <div class="bar-right"><a class="nav-book" href="https://calendar.proton.me/bookings#bBhWWZU58l5EDETsgP4UAC5LmsnZauwb7FYi9TYeCno=" target="_blank" rel="noopener">Book a call</a><a class="li-icon" href="https://www.linkedin.com/in/malou-michelle/" target="_blank" rel="noopener" aria-label="Malou on LinkedIn"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a><a class="nav-cta" href="#audit">Free audit</a><button type="button" class="menu-btn" id="menu-btn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button></div>
   </div>
@@ -824,9 +840,9 @@
     <div class="hero-top">
     <div class="hero-text">
     <h1><span class="l1">You do meaningful work.</span> <em>I put it into words.</em></h1>
-    <p class="lede">Email funnels, newsletters, and social media posts for people who regenerate hearts, bodies, or the&nbsp;Earth.</p>
+    <p class="lede">Story-led email and social media marketing that makes the right people say yes to what you&nbsp;offer.</p>
     <div class="cta-row">
-      <a class="btn gold" href="#audit">Get a free written audit</a>
+      <a class="btn gold" href="#audit">Get a free content audit</a>
       <a class="btn ghost" href="https://calendar.proton.me/bookings#bBhWWZU58l5EDETsgP4UAC5LmsnZauwb7FYi9TYeCno=" target="_blank" rel="noopener">Book a call</a>
     </div>
     </div>
@@ -847,8 +863,9 @@
       <p>People say <strong><em>yes</em></strong> once they feel they know you, trust you, and see the value you provide. <span class="mywork">I write to touch hearts, because that is where a full <strong><em>yes</em></strong>&nbsp;lives.</span></p>
     </div>
       <div class="who-in">
-      <p class="who-lead">Solo practitioners, founders, and nonprofits<br class="mbr"> in these&nbsp;fields:</p>
-      <ul class="who-grid"><li>Health &amp;&nbsp;longevity</li><li>Somatics</li><li>Psychedelic therapy</li><li>Spirituality</li><li>Personal growth</li><li>Leadership</li><li>Nature regeneration</li><li>Deathcare</li></ul>
+      <h3 class="who-h">Who I work with</h3>
+      <p class="who-lead">Solo practitioners, companies, and nonprofits<br class="mbr"> in these&nbsp;fields:</p>
+      <ul class="who-grid"><li>Health &amp;&nbsp;longevity</li><li>Death &amp;&nbsp;grief</li><li>Somatics</li><li>Psychedelics</li><li>Spirituality</li><li>Personal growth</li><li>Leadership</li><li>Nature regeneration</li></ul>
     </div>
   </div>
 </section>
@@ -882,7 +899,7 @@
       </li>
       <li class="fb" style="width:80%;--s:3.12%;--c:33,63,111">
         <span class="fcap">5 · Yes</span>
-        <h3>They buy, apply, join, or give</h3>
+        <h3>They buy, join, or give</h3>
         <div class="fmore"><div><p>A short email sequence makes<br class="mbr"> the offer when they&#39;re&nbsp;ready.</p></div></div>
       </li>
       <li class="fb" style="width:75%;--s:3.33%;--c:154,104,62">
@@ -895,7 +912,7 @@
 </section>
 
 <section class="dark inbox">
-  <div class="wrap"><p class="pull-q">You know the emails you&#39;re excited to see in your inbox and can&#39;t wait to open? <em>That&#39;s what I&nbsp;write.</em></p><p class="pull-sub"><a href="https://deathtechroadmap.com" target="_blank" rel="noopener">Read my 5-day email course</a> to see how I&nbsp;write.</p></div>
+  <div class="wrap"><p class="pull-q">You know the emails you&#39;re excited to see in your inbox and can&#39;t wait to open? <em>That&#39;s what I&nbsp;write.</em></p><p class="pull-sub"><a href="https://deathtechroadmap.com" target="_blank" rel="noopener">Sign up for my 5-day email course</a> for deathtech founders to see how I&nbsp;write.</p></div>
 </section>
 
 <section id="what">
@@ -910,7 +927,7 @@
         <span class="offer-tag">Social media content</span><span class="steptag">Steps 1 and 2 of the path</span>
         <h3>You know your stuff, but online nobody notices</h3>
         <div class="action"><span class="do"><b>What I do for you</b>I write your <strong>posts in your voice</strong>, from your story and knowledge.</span><b class="get">What you get</b><strong>The people who need to notice you finally do</strong>: clients, donors, journalists, or investors.</div>
-        <a class="t-more" href="/social-media/">How it works &rarr;</a>
+        <a class="t-more" href="/social-media/">More about this offer &rarr;</a>
       </div>
       <div class="type">
         <div class="t-ph" style="--img:url(images/email-sequences.jpg)" aria-hidden="true"></div>
@@ -918,15 +935,15 @@
         <span class="offer-tag">Automated email sequences</span><span class="steptag">Steps 3 and 5 of the path</span>
         <h3>People look you up, then you never hear from them again</h3>
         <div class="action"><span class="do"><b>What I do for you</b>I write the <strong>email course or guide your visitors get for free</strong>, plus welcome and sales sequences.</span><b class="get">What you get</b><strong>Your list grows</strong> as visitors leave their email, and your emails warm them up.</div>
-        <a class="t-more" href="/email-sequences/">How it works &rarr;</a>
+        <a class="t-more" href="/email-sequences/">More about this offer &rarr;</a>
       </div>
       <div class="type">
         <div class="t-ph" style="--img:url(images/newsletter.jpg)" aria-hidden="true"></div>
         <div class="t-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div>
-        <span class="offer-tag">Newsletter</span><span class="steptag">Step 4 of the path</span>
+        <span class="offer-tag">Newsletter</span><span class="steptag">Steps 4 and 6 of the path</span>
         <h3>Your list could get people to buy, join, or give. Right now it doesn&#39;t</h3>
         <div class="action"><span class="do"><b>What I do for you</b>I write your <strong>weekly newsletter</strong> and manage your email list.</span><b class="get">What you get</b>Your readers <strong>open it every week</strong> and think of you when they need you.</div>
-        <a class="t-more" href="/newsletter/">How it works &rarr;</a>
+        <a class="t-more" href="/newsletter/">More about this offer &rarr;</a>
       </div>
     </div>
     <div class="type-dots" aria-hidden="true"><span class="on"></span><span></span><span></span></div>
@@ -942,7 +959,7 @@
       <div class="verdict" id="verdict" aria-live="polite"></div>
     </details>
     <div class="cta-row cta-mid">
-      <a class="btn gold" href="#audit">Get a free written audit</a>
+      <a class="btn gold" href="#audit">Get a free content audit</a>
       <a class="btn ghost" href="https://calendar.proton.me/bookings#bBhWWZU58l5EDETsgP4UAC5LmsnZauwb7FYi9TYeCno=" target="_blank" rel="noopener">Book a call</a>
     </div>
   </div>
@@ -1028,7 +1045,7 @@
   <div class="wrap">
     <div class="audit">
       <div class="audit-copy">
-      <h2>Get a free written audit of your content</h2>
+      <h2>Get a free content audit</h2>
       <p>Send me your website or your main social profile. Within 5 business days I'll email you a written audit of 2&nbsp;to&nbsp;4&nbsp;pages.</p>
       <ul>
         <li>What already works, and&nbsp;why</li>
@@ -1073,7 +1090,7 @@
       <details>
         <summary>Can AI do this?</summary>
         <p>No. AI speeds up research and planning. <strong>The writing needs a person</strong>: someone who asks the right questions, listens to you, and can read between the&nbsp;lines.</p>
-        <p>So <strong>I write your emails and posts myself</strong>. I use AI for research, planning, and checking my own drafts. <a class="textlink" href="https://deathtechroadmap.com" target="_blank" rel="noopener">Read my 5-day email course to see how I&nbsp;write.</a></p>
+        <p>So <strong>I write your emails and posts myself</strong>. I use AI for research, planning, and checking my own drafts. <a class="textlink" href="https://deathtechroadmap.com" target="_blank" rel="noopener">Sign up for my 5-day email course for deathtech founders</a> to see how I&nbsp;write.</p>
       </details>
       <details>
         <summary>Will it sound like me?</summary>
@@ -1096,18 +1113,18 @@
     <h2>Ready for the right people <em>to say yes?</em></h2>
     <p>Let me look at your content first, or book a 30-minute&nbsp;call.</p>
     <div class="cta-row">
-      <a class="btn gold" href="#audit">Get a free written audit</a>
+      <a class="btn gold" href="#audit">Get a free content audit</a>
       <a class="btn ghost" href="https://calendar.proton.me/bookings#bBhWWZU58l5EDETsgP4UAC5LmsnZauwb7FYi9TYeCno=" target="_blank" rel="noopener">Book a call</a>
     </div>
   </div>
 </section>
 
-<aside class="nudge" id="nudge" aria-label="Free written audit" hidden>
+<aside class="nudge" id="nudge" aria-label="Free content audit" hidden>
   <button type="button" class="nudge-x" id="nudge-x" aria-label="Close">&times;</button>
-  <span class="eyebrow">Free, and I write it myself</span>
+  <span class="eyebrow">A free content audit, written by me</span>
   <p>Send me your website or social profile. Within 5 business days I email you 2 to 4 pages: what already works, what's missing, and the first things I'd&nbsp;change.</p>
   <span class="nudge-m">Free: 2 to 4 pages on your content</span>
-  <a class="btn gold" href="#audit" id="nudge-go">Request my audit</a>
+  <a class="btn gold" href="#audit" id="nudge-go">Get my free content audit</a>
   <small class="nudge-fine">The form asks for your name, email and website.</small>
 </aside>
 
@@ -1128,7 +1145,7 @@
            4:"New subscribers get no emails from you after they sign up.",
            5:"Your list hasn't heard from you in over a month.",
            6:"Your emails go out and nobody replies."};
-  var groups=[{name:"Social media content",qs:[1,2]},{name:"Email sequences",qs:[3,4]},{name:"Newsletter",qs:[5,6]}];
+  var groups=[{name:"Social media content",qs:[1,2]},{name:"Automated email sequences",qs:[3,4]},{name:"Newsletter",qs:[5,6]}];
   var v=document.getElementById('verdict');
   function render(){
     if(Object.keys(ans).length<6){v.classList.remove('show');return;}
@@ -1138,8 +1155,8 @@
       if(no.length){items.push("<li><span class='vname'>"+g.name+".</span> "+no.map(function(q){return why[q];}).join("&nbsp;")+"</li>");}
     });
     var h;
-    if(!items.length){h="<b>The basics are in place</b>You post, people can join your list, and your list hears from you. A written audit will show what to sharpen. <a href='#audit'>Get the free audit.</a>";}
-    else{h="<b>"+(items.length>1?"Where your gaps are":"Where your gap is")+"</b><ul>"+items.join("")+"</ul>Want me to look at it in detail? <a href='#audit'>Get the free written audit.</a>";}
+    if(!items.length){h="<b>The basics are in place</b>You post, people can join your list, and your list hears from you. A content audit will show what to sharpen. <a href='#audit'>Get the free audit.</a>";}
+    else{h="<b>"+(items.length>1?"Where your gaps are":"Where your gap is")+"</b><ul>"+items.join("")+"</ul>Want me to look at it in detail? <a href='#audit'>Get the free content audit.</a>";}
     v.innerHTML=h;v.classList.add('show');
   }
   document.querySelectorAll('.yn').forEach(function(grp){
@@ -1219,7 +1236,9 @@
 <script>
 (function(){var b=document.getElementById('menu-btn'),bar=document.querySelector('.bar');if(!b)return;
 b.addEventListener('click',function(){var o=bar.classList.toggle('open');b.setAttribute('aria-expanded',o)});
-bar.querySelectorAll('.nav-links a').forEach(function(a){a.addEventListener('click',function(){bar.classList.remove('open');b.setAttribute('aria-expanded','false')})});})();
+bar.querySelectorAll('.nav-links a, .bar-right a').forEach(function(a){a.addEventListener('click',function(){bar.classList.remove('open');b.setAttribute('aria-expanded','false')})});})();
+/* in-page jumps: open the funnel steps first so the page doesn't grow mid-scroll */
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a||a.getAttribute('href')=='#')return;document.documentElement.classList.add('jump');document.querySelectorAll('.fb').forEach(function(f){f.classList.add('open')});setTimeout(function(){document.documentElement.classList.remove('jump')},50)},true);
 </script>
 <script>
 (function(){var q=document.getElementById('quotes');if(!q)return;var mq=window.matchMedia('(max-width:600px)');
