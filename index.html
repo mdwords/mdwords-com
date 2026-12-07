@@ -657,7 +657,8 @@
   .fb h3{color:rgb(var(--c))!important;padding:0 16px;font-size:17px}
   .fb .fmore{padding:0 16px}
   .fb .fmore p{color:var(--ink-2)!important;max-width:none;margin:8px auto 0!important;text-wrap:initial}
-  .fb .mbr{display:inline!important}
+  @media(max-width:600px){.fb .mbr{display:inline!important}}
+  @media(min-width:601px){.fb .fmore p{white-space:nowrap}}
   @media(max-width:600px){
     .fb h3{font-size:clamp(15.5px,4.5vw,17px)!important;white-space:nowrap}
     .fb .fmore p{font-size:clamp(12.5px,3.8vw,14.5px)!important;max-width:none!important;white-space:nowrap}
@@ -777,7 +778,7 @@
     <div class="hero-top">
     <div class="hero-text">
     <h1><span class="l1">You do meaningful work.</span> <em>I put it into words.</em></h1>
-    <p class="lede">Emails, newsletters, and social media posts for people who regenerate hearts, bodies, or the&nbsp;Earth.</p>
+    <p class="lede">Email funnels, newsletters, and social media posts for people who regenerate hearts, bodies, or the&nbsp;Earth.</p>
     <div class="cta-row">
       <a class="btn gold" href="#audit">Get a free written audit</a>
       <a class="btn ghost" href="https://calendar.proton.me/bookings#bBhWWZU58l5EDETsgP4UAC5LmsnZauwb7FYi9TYeCno=" target="_blank" rel="noopener">Book a call</a>
