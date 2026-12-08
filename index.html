@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>mdwords | Story-led email marketing + social media content</title>
-<meta name="description" content="Emails, newsletters, and social media posts that reach the right people and make them say yes to what you offer.">
+<title>Malou Michelle | Story-led email &amp; social media marketing</title>
+<meta name="description" content="Story-led email &amp; social media marketing that makes the right people say yes to what you offer. Start with a free content audit.">
 <link rel="canonical" href="https://mdwords.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mdwords.com/">
-<meta property="og:title" content="mdwords by Malou Michelle | Story-led email + content marketing">
-<meta property="og:description" content="Emails, newsletters, and social media posts that reach the right people and make them say yes to what you offer.">
+<meta property="og:title" content="Malou Michelle | Story-led email &amp; social media marketing">
+<meta property="og:description" content="Story-led email &amp; social media marketing that makes the right people say yes to what you offer. Start with a free content audit.">
 <meta property="og:image" content="https://mdwords.com/og-home-14.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -846,6 +846,14 @@
   @media(max-width:600px){.types .t-ph{height:72px!important}}
   .how-next{text-align:center;margin-top:28px!important;font-size:15px;color:#E2E4DD}
   .how-next a{color:#F4F0E8;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+  /* final pre-launch fixes (v147) */
+  .nudge .eyebrow{padding-right:30px}
+  .audit-copy>p a{color:var(--navy);font-weight:600}
+  @media(max-width:600px){
+    .yn button{font-size:12px!important;min-height:44px;padding:0 18px!important}
+    .checker{padding-bottom:84px}
+  }
+  .nav-cta{font-size:11px!important}
 </style>
 </head>
 <body>
@@ -1077,7 +1085,7 @@
     <div class="audit">
       <div class="audit-copy">
       <h2>Get a free content audit</h2>
-      <p>Send me your website or your main social profile. Within 5 business days I'll email you a written audit of 2&nbsp;to&nbsp;4&nbsp;pages, with changes you can make yourself. No call needed: I review your content with my own analytical framework. Want help with the rest? Book a free 30-minute intro&nbsp;call.</p>
+      <p>Send me your website or your main social profile. Within 5 business days I'll email you a written audit of 2&nbsp;to&nbsp;4&nbsp;pages, with changes you can make yourself. No call needed: I go through your site and posts myself, using my own analytical framework, and write down what I&#39;d change. Want my help after that? <a href="https://calendar.proton.me/bookings#bBhWWZU58l5EDETsgP4UAC5LmsnZauwb7FYi9TYeCno=" target="_blank" rel="noopener">Book a free 30-minute intro&nbsp;call.</a></p>
       <ul>
         <li>What already works, and&nbsp;why</li>
         <li>Which channels you use, and what's&nbsp;missing</li>
@@ -1113,7 +1121,7 @@
       </details>
       <details>
         <summary>How long do we work together?</summary>
-        <p>The minimum is <strong>3 months</strong>. To see results, I recommend <strong>at least 6&nbsp;months</strong>.</p>
+        <p>A newsletter or social media posts are ongoing work, with a minimum of <strong>3 months</strong>. To see results, I recommend <strong>at least 6&nbsp;months</strong>. Automated email sequences are a project and usually take <strong>2 to 3&nbsp;months</strong>.</p>
       </details>
       <details>
         <summary>Can you guarantee results?</summary>
@@ -1130,7 +1138,7 @@
       </details>
       <details>
         <summary>How much of my time does it take?</summary>
-        <p><strong>One 30 to 60-minute call a week</strong>, plus the time to read what I've written before it goes&nbsp;out.</p>
+        <p>It depends on the offer. <strong>For a newsletter or social media posts:</strong> about 1 to 1.5 hours a week, a 30 to 60-minute call plus reading the drafts. <strong>For automated email sequences:</strong> a first interview of about 2 hours, then answering my questions and approving the&nbsp;emails.</p>
       </details>
       <details>
         <summary>I don't have an email list yet. Can we still work together?</summary>
@@ -1154,10 +1162,10 @@
 <aside class="nudge" id="nudge" aria-label="Free content audit" hidden>
   <button type="button" class="nudge-x" id="nudge-x" aria-label="Close">&times;</button>
   <span class="eyebrow">A free content audit, written by me</span>
-  <p>Send me your website or social profile. Within 5 business days I email you 2 to 4 pages: what already works, what's missing, and the first things I'd&nbsp;change.</p>
+  <p>Send me your website or social profile. Within 5 business days I&#39;ll email you 2 to 4 pages: what already works, what's missing, and the first things I'd&nbsp;change.</p>
   <span class="nudge-m">Free content audit: 2&nbsp;to&nbsp;4&nbsp;pages</span>
   <a class="btn gold" href="#audit" id="nudge-go">Get my <span class="nd">free content </span>audit</a>
-  <small class="nudge-fine">The form asks for your name, email and website.</small>
+  <small class="nudge-fine">The form asks for your name, email, and website or social profile.</small>
 </aside>
 
 <footer class="foot">
@@ -1176,7 +1184,7 @@
            3:"Visitors can't sign up for anything, so you can't reach them again.",
            4:"New subscribers get no emails from you after they sign up.",
            5:"Your list hasn't heard from you in over a month.",
-           6:"Your emails go out and nobody replies."};
+           6:"People don't reply to your emails."};
   var groups=[{name:"Social media content",qs:[1,2]},{name:"Automated email sequences",qs:[3,4]},{name:"Newsletter",qs:[5,6]}];
   var v=document.getElementById('verdict');
   function render(){
@@ -1187,7 +1195,7 @@
       if(no.length){items.push("<li><span class='vname'>"+g.name+".</span> "+no.map(function(q){return why[q];}).join("&nbsp;")+"</li>");}
     });
     var h;
-    if(Object.keys(ans).every(function(k){return ans[k]==='n';})){h="<b>You're starting from scratch</b>Nothing to audit yet. <a href='https://calendar.proton.me/bookings#bBhWWZU58l5EDETsgP4UAC5LmsnZauwb7FYi9TYeCno=' target='_blank' rel='noopener'>Book a free 30-minute intro call</a> and we'll map out where to&nbsp;begin.";}
+    if(Object.keys(ans).every(function(k){return ans[k]==='n';})){h="<b>You're starting from scratch</b>Have a website or a social profile? <a href='#audit'>Get the free content audit.</a> Nothing online yet? <a href='https://calendar.proton.me/bookings#bBhWWZU58l5EDETsgP4UAC5LmsnZauwb7FYi9TYeCno=' target='_blank' rel='noopener'>Book a free 30-minute intro call</a> and we'll map out where to&nbsp;begin.";}
     else if(!items.length){h="<b>The basics are in place</b>You post, people can join your list, and your list hears from you. A content audit will show what to sharpen. <a href='#audit'>Get the free content audit.</a>";}
     else{h="<b>"+(items.length>1?"Where your gaps are":"Where your gap is")+"</b><ul>"+items.join("")+"</ul>Want me to look at it in detail? <a href='#audit'>Get the free content audit.</a>";}
     v.innerHTML=h;v.classList.add('show');
