@@ -816,6 +816,15 @@
   @media(min-width:721px){.nav-links a{font-size:15px!important;color:var(--ink)!important;font-weight:500}.nav-links a:hover{color:var(--navy,#213F6F)!important}}
   @media(min-width:721px) and (max-width:900px){.nav-links a{font-size:14px!important}.nav-links{gap:16px}}
   @media(max-width:720px){.nav-links a.d-only{display:none!important}}
+  @media(max-width:600px){#nudge-go .nd{display:none}}
+  /* phone breathing room (v141) */
+  @media(max-width:600px){
+    #how .step h3{font-size:14.5px!important;white-space:normal!important;text-wrap:balance!important;line-height:1.35;max-width:16em!important}
+    #how .step{align-items:center}
+    .who-in .who-grid li{padding-left:8px!important;padding-right:8px!important}
+    .hero-proof li{font-size:12px!important;column-gap:16px!important;padding:8px 0!important}
+  }
+  @media(max-width:360px){.hero-proof li{font-size:11px!important;column-gap:10px!important}}
 </style>
 </head>
 <body>
@@ -890,7 +899,7 @@
       <li class="fb" style="width:90%;--s:2.78%;--c:44,98,121">
         <span class="fcap">3 · Sign-up</span>
         <h3>They give you their email</h3>
-        <div class="fmore"><div><p>For a free guide or email course<br class="mbr"> that helps with their&nbsp;problem.</p></div></div>
+        <div class="fmore"><div><p>For a free email course or guide<br class="mbr"> that helps with their&nbsp;problem.</p></div></div>
       </li>
       <li class="fb" style="width:85%;--s:2.94%;--c:45,82,135">
         <span class="fcap">4 · Trust</span>
@@ -900,7 +909,7 @@
       <li class="fb" style="width:80%;--s:3.12%;--c:33,63,111">
         <span class="fcap">5 · Yes</span>
         <h3>They buy, join, or give</h3>
-        <div class="fmore"><div><p>A short email sequence makes<br class="mbr"> the offer when they&#39;re&nbsp;ready.</p></div></div>
+        <div class="fmore"><div><p>A few sales emails make<br class="mbr"> the offer when they&#39;re&nbsp;ready.</p></div></div>
       </li>
       <li class="fb" style="width:75%;--s:3.33%;--c:154,104,62">
         <span class="fcap">6 · Repeat</span>
@@ -934,7 +943,7 @@
         <div class="t-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="14" height="10" rx="1.5"/><path d="M3 8l7 5 7-5"/><path d="M19 9h2M19 12h2M19 15h2"/></svg></div>
         <span class="offer-tag">Automated email sequences</span><span class="steptag">Steps 3 and 5 of the path</span>
         <h3>People look you up, then you never hear from them again</h3>
-        <div class="action"><span class="do"><b>What I do for you</b>I write the <strong>email course or guide your visitors get for free</strong>, plus welcome and sales sequences.</span><b class="get">What you get</b><strong>Your list grows</strong> as visitors leave their email, and your emails warm them up.</div>
+        <div class="action"><span class="do"><b>What I do for you</b>I write the <strong>email course or guide your visitors get for free</strong>, plus the welcome and sales emails that&nbsp;follow.</span><b class="get">What you get</b><strong>Your list grows</strong> as visitors leave their email, and your emails warm them up.</div>
         <a class="t-more" href="/email-sequences/">More about this offer &rarr;</a>
       </div>
       <div class="type">
@@ -952,7 +961,7 @@
       <summary><span><span class="eyebrow">Not sure?</span><span class="ck-h">Answer six yes/no questions to see what&#39;s missing.</span></span></summary>
       <div class="check-q"><span>Do you post on social media at least once a week?</span><span class="yn" data-q="1"><button type="button" data-v="y">Yes</button><button type="button" data-v="n">No</button></span></div>
       <div class="check-q"><span>In the last month, did someone new contact you because of a post?</span><span class="yn" data-q="2"><button type="button" data-v="y">Yes</button><button type="button" data-v="n">No</button></span></div>
-      <div class="check-q"><span>Can a visitor to your website sign up for something free?<span class="sub">A guide, an email course, a webinar.</span></span><span class="yn" data-q="3"><button type="button" data-v="y">Yes</button><button type="button" data-v="n">No</button></span></div>
+      <div class="check-q"><span>Can a visitor to your website sign up for something free?<span class="sub">An email course, a guide, or a webinar.</span></span><span class="yn" data-q="3"><button type="button" data-v="y">Yes</button><button type="button" data-v="n">No</button></span></div>
       <div class="check-q"><span>When someone signs up, do they get emails from you automatically?</span><span class="yn" data-q="4"><button type="button" data-v="y">Yes</button><button type="button" data-v="n">No</button></span></div>
       <div class="check-q"><span>Did your email list hear from you in the last 30 days?</span><span class="yn" data-q="5"><button type="button" data-v="y">Yes</button><button type="button" data-v="n">No</button></span></div>
       <div class="check-q"><span>Do people reply to your emails?</span><span class="yn" data-q="6"><button type="button" data-v="y">Yes</button><button type="button" data-v="n">No</button></span></div>
@@ -973,10 +982,10 @@
     </div>
     <div class="steps">
       <div class="step"><span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M16 16l4 4"/></svg></span><span class="sn">1</span><div><h3>I research your industry and audience</h3></div></div>
-      <div class="step"><span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span class="sn">2</span><div><h3>We have a call about your goals</h3></div></div>
+      <div class="step"><span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span class="sn">2</span><div><h3>We start with a first interview<span class="d-only"> about your story</span></h3></div></div>
       <div class="step"><span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/><path d="M12 12h.01"/></svg></span><span class="sn">3</span><div><h3>I plan what to send, to whom, and when</h3></div></div>
       <div class="step"><span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18l-7 8v7l-4-2v-5z"/></svg></span><span class="sn">4</span><div><h3>I set up your emails and <span class="d-only">create a </span>schedule</h3></div></div>
-      <div class="step"><span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg></span><span class="sn">5</span><div><h3>Every week I harvest your stories</h3></div></div>
+      <div class="step"><span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg></span><span class="sn">5</span><div><h3>On our weekly call, I harvest your stories</h3></div></div>
       <div class="step"><span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-5L16 4l4 4L9 19z"/><path d="M14 6l4 4"/></svg></span><span class="sn">6</span><div><h3>I write, you approve</h3></div></div>
       <div class="step"><span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4M4 20h16M8 16v-4M12 16V8M16 16v-6"/></svg></span><span class="sn">7</span><div><h3>Every month we check<span class="d-only"> the numbers</span> and improve</h3></div></div>
     </div>
@@ -1046,7 +1055,7 @@
     <div class="audit">
       <div class="audit-copy">
       <h2>Get a free content audit</h2>
-      <p>Send me your website or your main social profile. Within 5 business days I'll email you a written audit of 2&nbsp;to&nbsp;4&nbsp;pages.</p>
+      <p>Send me your website or your main social profile. Within 5 business days I'll email you a written audit of 2&nbsp;to&nbsp;4&nbsp;pages, with changes you can make yourself. Want help with the rest? Book a free 30-minute intro&nbsp;call.</p>
       <ul>
         <li>What already works, and&nbsp;why</li>
         <li>Which channels you use, and what's&nbsp;missing</li>
@@ -1073,7 +1082,7 @@
     <div class="faq">
       <details>
         <summary>What does it cost?</summary>
-        <p>It depends on what you need written and how often. After the audit or a 30-minute call, I send you a clear scope and a quote. Both are&nbsp;free.</p>
+        <p>It depends on what you need written and how often. The content audit and the 30-minute intro call are both free. On the call, we talk about your goals and how I can help you reach them. After that, I send you a clear scope and a&nbsp;quote.</p>
       </details>
       <details>
         <summary>I don't sell anything. Is this for me?</summary>
@@ -1102,7 +1111,7 @@
       </details>
       <details>
         <summary>I don't have an email list yet. Can we still work together?</summary>
-        <p>Yes. We start with <strong>the email course or guide</strong> that gives people a reason to join your&nbsp;list.</p>
+        <p>Yes. We start with <strong>an email course or guide your visitors get for free</strong>. That gives them a reason to join your&nbsp;list.</p>
       </details>
     </div>
   </div>
@@ -1111,7 +1120,7 @@
 <section class="dark close nat" style="--img:url(images/close-home.jpg)">
   <div class="wrap">
     <h2>Ready for the right people <em>to say yes?</em></h2>
-    <p>Let me look at your content first, or book a 30-minute&nbsp;call.</p>
+    <p>Start with a free content audit. Want more? Book a free 30-minute intro call to talk about your&nbsp;goals.</p>
     <div class="cta-row">
       <a class="btn gold" href="#audit">Get a free content audit</a>
       <a class="btn ghost" href="https://calendar.proton.me/bookings#bBhWWZU58l5EDETsgP4UAC5LmsnZauwb7FYi9TYeCno=" target="_blank" rel="noopener">Book a call</a>
@@ -1123,8 +1132,8 @@
   <button type="button" class="nudge-x" id="nudge-x" aria-label="Close">&times;</button>
   <span class="eyebrow">A free content audit, written by me</span>
   <p>Send me your website or social profile. Within 5 business days I email you 2 to 4 pages: what already works, what's missing, and the first things I'd&nbsp;change.</p>
-  <span class="nudge-m">Free: 2 to 4 pages on your content</span>
-  <a class="btn gold" href="#audit" id="nudge-go">Get my free content audit</a>
+  <span class="nudge-m">Free content audit: 2&nbsp;to&nbsp;4&nbsp;pages</span>
+  <a class="btn gold" href="#audit" id="nudge-go">Get my <span class="nd">free content </span>audit</a>
   <small class="nudge-fine">The form asks for your name, email and website.</small>
 </aside>
 
@@ -1155,7 +1164,7 @@
       if(no.length){items.push("<li><span class='vname'>"+g.name+".</span> "+no.map(function(q){return why[q];}).join("&nbsp;")+"</li>");}
     });
     var h;
-    if(!items.length){h="<b>The basics are in place</b>You post, people can join your list, and your list hears from you. A content audit will show what to sharpen. <a href='#audit'>Get the free audit.</a>";}
+    if(!items.length){h="<b>The basics are in place</b>You post, people can join your list, and your list hears from you. A content audit will show what to sharpen. <a href='#audit'>Get the free content audit.</a>";}
     else{h="<b>"+(items.length>1?"Where your gaps are":"Where your gap is")+"</b><ul>"+items.join("")+"</ul>Want me to look at it in detail? <a href='#audit'>Get the free content audit.</a>";}
     v.innerHTML=h;v.classList.add('show');
   }
